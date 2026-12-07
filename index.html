@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>脸型换发型</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>脸型换发型</h1>
+    <p class="sub">选脸型 · 点发型 · 直接看效果</p>
+  </header>
+
+  <div class="sec"><span class="dot"></span>选你的脸型<em id="faceNow"></em></div>
+  <div class="chips" id="faceChips"></div>
+
+  <div class="stage"><canvas id="stage" width="360" height="440"></canvas></div>
+
+  <div class="card" id="info">
+    <div class="row"><h3 id="stName">—</h3><span class="badge g" id="stBadge">很合适</span></div>
+    <p id="stWhy">—</p>
+    <div class="meta" id="stMeta"></div>
+  </div>
+
+  <div class="sec"><span class="dot"></span>点一个发型试试<em id="styleNow"></em></div>
+  <div class="chips hchips" id="styleChips"></div>
+
+  <div class="sec"><span class="dot"></span>换发色</div>
+  <div class="colors" id="colors"></div>
+
+  <div class="actions">
+    <button class="btn" id="saveBtn">存一张图</button>
+    <button class="btn2" id="resetBtn">重来</button>
+  </div>
+
+  <div class="faceTips" id="faceTips"></div>
+
+  <details class="tipbox">
+    <summary>不确定自己是什么脸型？</summary>
+    <ol>
+      <li>把头发全部往后梳，正对镜子，光线打正。</li>
+      <li>看额头、颧骨、下颌哪一处最宽。</li>
+      <li>脸长（发际线到下巴）明显大于脸宽 → 长脸；三处差不多宽、下颌有角 → 方脸；颧骨最宽、下巴偏尖 → 心形脸或菱形脸；线条圆润没棱角 → 圆脸或鹅蛋脸。</li>
+    </ol>
+  </details>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-in">
+    <img id="shot" alt="搭配效果">
+    <p>长按图片，保存到相册</p>
+    <button class="btn2" id="closeModal">关掉</button>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
